@@ -1,0 +1,27 @@
+{
+  "name": "yourai_bot",
+  "version": "1.0.0",
+  "description": "Telegram AI Bot with aitunnel API",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "ai",
+    "chatgpt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "openai": "^4.28.0",
+    "pino": "^9.3.0",
+    "pino-pretty": "^11.2.2",
+    "dotenv": "^16.4.5"
+  }
+}
+
